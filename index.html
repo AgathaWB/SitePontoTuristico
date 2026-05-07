@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo em Palmas - PR</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /*para as imagens do Carousel */
+        .carousel-item img {
+            height: 500px;
+            object-fit: cover;
+        }
+        /*para uniformizar as imagens dos Cards e não deixar distorcidas */
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+        body {
+            background-color: #f8f9fa;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Palmas Tur</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#pontos-turisticos">Pontos Turísticos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#curiosidades">Curiosidades</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="parque-usina-eolica-de.jpg" class="d-block w-100" alt="Parque Eólico">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Parque Eólico de Palmas</h5>
+                    <p>O primeiro parque eólico do Sul do Brasil.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="frio_de_palmas.jpg" class="d-block w-100" alt="Frio em Palmas">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Clima de Montanha</h5>
+                    <p>Conheça uma das cidades mais geladas do Paraná.</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <div class="container my-5">
+        <h2 id="pontos-turisticos" class="text-center mb-4">Principais Atrações</h2>
+        
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="catedralm.jpeg" class="card-img-top" alt="Catedral">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Catedral do Senhor Bom Jesus</h5>
+                        <p class="card-text">Um marco histórico e religioso no centro da cidade, com uma arquitetura belíssima.</p>
+                        <a href="#" class="btn btn-primary mt-auto">Ver localização</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="cachoeira.jpg" class="card-img-top" alt="Cachoeira do Rio Lageado">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Cachoeira do Rio Lageado</h5>
+                        <p class="card-text">Faz parte das atrações naturais da região de Palmas, conhecida por sua paisagem serrana e belezas naturais.</p>
+                        <a href="#" class="btn btn-primary mt-auto">Horários</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="santuario.jpg" class="card-img-top" alt="Santuário">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Santuário N. Sra. de Fátima</h5>
+                        <p class="card-text">Local de muita paz e religiosidade, ideal para momentos de reflexão.</p>
+                        <a href="#" class="btn btn-primary mt-auto">Saiba mais</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <hr class="my-5">
+
+        <div class="row justify-content-center" id="curiosidades">
+            <div class="col-md-8">
+                <h3 class="mb-3">Dicas para sua Viagem</h3>
+                <ul class="list-group shadow">
+                    <li class="list-group-item active" aria-current="true">O que não esquecer:</li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        Casacos pesados (faz muito frio)
+                    </li>
+                    <li class="list-group-item">Câmera fotográfica para o Parque Eólico</li>
+                    <li class="list-group-item">Provar o tradicional pinhão da região</li>
+                    <li class="list-group-item">Visitar durante as geadas de inverno</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <p>&copy;2026 Palmas-PR </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
